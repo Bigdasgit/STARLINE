@@ -77,7 +77,7 @@ class Nonlinear_GCNs(MessagePassing):
 
     def update(self, aggr_out):
         return aggr_out
-
+#line
 class LINE(nn.Module):
     def __init__(self, nonzero_idx, feat_embed_dim, gumbel_temp=0.1, cos_v=8, cos_t=8):
         super(LINE, self).__init__()
