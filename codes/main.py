@@ -2,7 +2,7 @@ from utility.parser import args
 from utility.load_data import data_generator
 from trainer import STARLINE_trainer
 from time import time
-
+#run_model
 def run_model():
     trainer = STARLINE_trainer(data_generator=data_generator, args=args)
     best_recall, stopping_step = 0, 0
