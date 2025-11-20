@@ -33,6 +33,7 @@ def normalize_laplacian(edge_index, edge_weight):
 
     return edge_weight
 
+#Our_GCNs
 class Our_GCNs(MessagePassing):
     def __init__(self, in_channels, out_channels):
         super(Our_GCNs, self).__init__(aggr='add')
