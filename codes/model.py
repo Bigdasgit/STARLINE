@@ -55,7 +55,7 @@ class Our_GCNs(MessagePassing):
     
     def update(self, aggr_out):
         return aggr_out
-
+#nonlinear
 class Nonlinear_GCNs(MessagePassing):
     def __init__(self, in_channels, out_channels):
         super(Nonlinear_GCNs, self).__init__(aggr='add')
