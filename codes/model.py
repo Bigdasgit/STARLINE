@@ -20,6 +20,7 @@ from torch_geometric.nn.inits import uniform
 from torch_geometric.utils.num_nodes import maybe_num_nodes
 from torch_scatter import scatter_add
 
+#normalize_laplacian
 def normalize_laplacian(edge_index, edge_weight):
 
     num_nodes = maybe_num_nodes(edge_index)
